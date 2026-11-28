@@ -1,9 +1,13 @@
 <div align="center">
 
-I want things to be beautiful.  
-I forgot things could be beautiful.  
-I forgot it was an option.  
-I had given up hope.
+ангел знает маи сикреты
+но не расказыай им
+кагда вернус к истокам
+вряд ли уже буду жывым
+ана найдет меня там
+где всигда буду адин
+миня пугает что с гадами
+я станавлюсь другим
 
 </div>
 
